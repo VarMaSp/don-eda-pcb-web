@@ -1,0 +1,55 @@
+[
+  {
+    "file": "react-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/facebook/react/main/LICENSE",
+    "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+    "note": "Upstream notice; exact bundled dependency version requires original lockfile."
+  },
+  {
+    "file": "three-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/mrdoob/three.js/dev/LICENSE",
+    "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "note": "Upstream notice; exact bundled dependency version requires original lockfile."
+  },
+  {
+    "file": "fflate-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/101arrowz/fflate/master/LICENSE",
+    "sha256": "0a1df3a083d0c010560aa342e87959c8c1070e6fd54545741f083f22d0c8b551",
+    "note": "Upstream notice; exact bundled dependency version requires original lockfile."
+  },
+  {
+    "file": "lucide-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/lucide-icons/lucide/main/LICENSE",
+    "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+    "note": "Upstream notice; exact bundled dependency version requires original lockfile."
+  },
+  {
+    "file": "noble-hashes-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/paulmillr/noble-hashes/main/LICENSE",
+    "sha256": "4f221aee6e072336700c408c68ab3b96a3fc09f6aebe6f48f1bd99e5ef13faec",
+    "note": "Upstream notice; exact bundled dependency version requires original lockfile."
+  },
+  {
+    "file": "noble-ciphers-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/paulmillr/noble-ciphers/main/LICENSE",
+    "sha256": "f36671a5487c9c5050efacb58011c37c24c55a889803cb036cf9d9a6347c1e2d",
+    "note": "Upstream notice; exact bundled dependency version requires original lockfile."
+  },
+  {
+    "file": "sparkfun-AD8232-LICENSE.md",
+    "url": "https://raw.githubusercontent.com/sparkfun/AD8232_Heart_Rate_Monitor/master/LICENSE.md",
+    "sha256": "27ead9d96887edb7cdf25981ab82b58f708709071b6be160949e6547e45bc117",
+    "note": "Upstream notice; exact bundled dependency version requires original lockfile."
+  },
+  {
+    "file": "KiCad-library-LICENSE.md",
+    "url": "https://raw.githubusercontent.com/KiCad/kicad-footprints/master/LICENSE.md",
+    "sha256": "285b027a721577d0bc0198f36e948c6c282ddaa4b58fef8ed826749576eb0aef",
+    "note": "Upstream notice; exact bundled dependency version requires original lockfile."
+  },
+  {
+    "file": "Antmicro-Orin-LICENSE.txt",
+    "source": "reference/gpu-carrier/Antmicro-Jetson-Orin-Baseboard.zip!LICENSE",
+    "sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c"
+  }
+]

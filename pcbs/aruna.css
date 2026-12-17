@@ -1,0 +1,18 @@
+
+@media screen{
+:root{--shell:#050815;--panel:#101323;--ink:#fff5fc;--muted:#c0b5ca;--line:#463347;--accent:#ff86c9}
+body{background:var(--shell);font-family:system-ui,sans-serif}
+body>header{background:#090c18;border-bottom:1px solid #523448;color:#f6eaf3}
+header .brand{display:inline-flex;gap:12px;align-items:center;color:#fff;font-weight:750}
+header .brand small{color:#ffa4d3;display:block;font-size:10px;letter-spacing:.24em}
+header .logo{display:grid;place-items:center;background:#180b19;color:white;border:2px dotted #ff77be;border-radius:8px;width:46px;height:40px;font:bold 10px monospace;box-shadow:0 0 9px #ff43aa42}
+header a,.toplink{color:#ffb5de}
+nav.stagebar{background:#100d1b;border-color:#463247}
+nav.stagebar a{color:#d6cbd9;white-space:nowrap}
+nav.stagebar a[aria-current=page],nav.stagebar a:hover{color:#ffabda;border-color:#ff72be;background:#271424}
+.landing{padding-top:clamp(28px,5vh,65px)}
+.landing .choices>a{border:1px solid #57374e;border-top:2px solid #fa73bc;border-radius:12px;background:#141122}
+.landing .choices>a:hover{background:#221528;box-shadow:0 0 12px #ff478e30}
+button.primary{background:#ae246f;color:white}
+:focus-visible{outline:3px solid #fd81c8}
+}

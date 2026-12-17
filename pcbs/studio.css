@@ -1,0 +1,35 @@
+.toplink{color:white}header{flex-wrap:wrap;height:auto;min-height:70px;padding-block:10px}header button{margin-left:0}header .toplink{margin-left:auto}.landing{padding-top:10vh;max-width:1200px}.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:32px 0}.choices a{display:block;background:white;border:1px solid #c3d5cd;padding:32px;border-radius:12px;color:inherit;text-decoration:none}.choices a:hover{border-color:#126854}.choices strong{display:block;margin-top:28px;color:#126854}.sheet{padding:18px 24px}.sheet table{width:100%;border-collapse:collapse}.sheet td,.sheet th{padding:9px;text-align:left;border-bottom:1px solid #cedbd6;vertical-align:top}.sheet a{color:#176c55}.sheet details{padding:12px 0}.sheet summary{cursor:pointer;font-weight:600}.scroll{overflow:auto}.sheet svg{min-width:640px;width:100%}.sheet input{max-width:100%;padding:7px}.links a{margin-right:14px}.tools{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.sheet h3{margin:24px 0 8px}
+@media print {
+ header,aside,.intro,.tools,button,form,details {display:none!important}
+ main,.layout,.sheet,.scroll,section {display:block!important;width:100%!important;max-width:none!important;overflow:visible!important;padding:0!important}
+ .drawing {break-before:page;break-inside:avoid}
+ .drawing svg {width:100%!important;min-width:0!important;max-height:85vh}
+ tr {break-inside:avoid}
+}
+#editPanel{margin:20px 0;border-block:1px solid #cbddd4;padding:12px 0}
+.editHead,.editTools{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.editHead{justify-content:space-between}
+.editHead h3{margin:4px 0}
+.editTools{margin:6px 0}
+.editTools :is(button,input,select){margin:0;width:auto;max-width:200px;font-size:13px;padding:7px 10px}
+.editTools button:disabled{opacity:.45;cursor:default}
+#editHint{font-size:13px;color:#214f47;overflow-wrap:anywhere}
+#editScene{display:block;min-width:0;width:100%;aspect-ratio:900/510;touch-action:none;user-select:none;background:#f6fbf8;border:1px solid #bdd4c9;border-radius:8px;cursor:grab;font-family:Arial,sans-serif}
+#editScene [data-ref]{cursor:move}
+#editScene [data-net]{cursor:pointer}
+#editScene [data-pin]{cursor:crosshair}
+#editScene [data-pin]:hover circle:last-of-type{stroke:#d17613;stroke-width:4}
+@media print{#editPanel{display:none!important}}
+
+#editPanel.expanded{position:fixed;inset:0;z-index:1000;overflow:auto;background:white;margin:0;padding:14px 3vw}
+#editPanel.expanded #editScene{height:calc(100vh - 245px);min-height:360px}
+#editPanel.expanded .editTools select{max-width:275px}
+
+#projectOverview{margin:28px 0;padding:22px 0;border-block:1px solid #bbd0c6}
+.projectTitle,.projectCards{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.projectTitle strong{color:#176c55}
+.projectCards section{flex:1 1 270px;background:white;border:1px solid #c3d5cd;border-radius:12px;padding:20px;align-self:stretch;overflow-wrap:anywhere}
+.projectCards p{max-height:6em;overflow:auto}
+#projectOverview progress{width:100%;accent-color:#126854}
+#projectOverview details{margin:14px 0}
+#projectOverview summary{cursor:pointer}

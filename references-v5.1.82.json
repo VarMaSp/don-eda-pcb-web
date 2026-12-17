@@ -1,0 +1,60 @@
+{
+  "version": "5.1.82",
+  "records": [
+    {
+      "match": [
+        "led",
+        "indicator"
+      ],
+      "topic": "LED indicator",
+      "review": "Check supply voltage, LED forward voltage and resistor dissipation at maximum current."
+    },
+    {
+      "match": [
+        "temperature",
+        "thermistor"
+      ],
+      "topic": "Temperature sensing",
+      "review": "Check sensor range, excitation current, self-heating and ADC input range."
+    },
+    {
+      "match": [
+        "ecg",
+        "electrode"
+      ],
+      "topic": "ECG bench acquisition",
+      "review": "Verify the requested channel count using a simulator and document the acquisition and isolation design."
+    },
+    {
+      "match": [
+        "stethoscope",
+        "electret"
+      ],
+      "topic": "Acoustic input",
+      "review": "Check microphone bias, amplifier headroom, loading and the measured filter response."
+    },
+    {
+      "match": [
+        "usb",
+        "jetson",
+        "carrier"
+      ],
+      "topic": "Carrier interfaces",
+      "review": "Verify connector pinout, rail sequencing, power budget and interface constraints against the selected module."
+    },
+    {
+      "match": [
+        "esp32",
+        "esp",
+        "esp32s3"
+      ],
+      "topic": "ESP module",
+      "review": "Confirm the exact module, supply current, boot straps, programming interface and antenna keepout against its datasheet."
+    },
+    {
+      "match": [],
+      "topic": "Board bring-up",
+      "review": "Record input limits, load current, connector polarity and the acceptance tests for each rail."
+    }
+  ]
+}
